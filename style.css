@@ -345,3 +345,97 @@ nav {
         padding: 25px 20px;
     }
 }
+
+@media (max-width: 480px) {
+    body {
+        padding: 8px;
+    }
+
+    nav {
+        padding: 12px 5px;
+        gap: 10px;
+    }
+
+    .navbar-title {
+        font-size: 1.3rem;
+    }
+
+    .add-task-btn {
+        padding: 9px 12px;
+        font-size: 0.8rem;
+        white-space: nowrap;
+    }
+
+    .board {
+        padding: 5px;
+        gap: 15px;
+    }
+
+    .board-column {
+        height: 350px;
+        padding: 12px;
+        border-radius: 8px;
+    }
+
+    .column-header h2 {
+        font-size: 1.1rem;
+    }
+
+    .task-count {
+        padding: 3px 8px;
+        font-size: 0.75rem;
+    }
+
+    .task-item {
+        padding: 10px;
+    }
+
+    .task-title {
+        font-size: 0.95rem;
+    }
+
+    .task-desc {
+        font-size: 0.8rem;
+    }
+
+    .delete-task-btn {
+        padding: 6px 10px;
+        font-size: 0.8rem;
+    }
+
+    .add-task-modal {
+        padding: 20px 15px;
+    }
+
+    .add-task-modal h2 {
+        font-size: 1.25rem;
+    }
+
+    .modal-actions {
+        gap: 8px;
+    }
+
+    .modal-actions button {
+        padding: 9px 13px;
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 350px) {
+    nav {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .navbar-title {
+        font-size: 1.2rem;
+    }
+
+    .add-task-btn {
+        width: 100%;
+    }
+
+    .board-column {
+        padding: 10px;
+    }
+}
