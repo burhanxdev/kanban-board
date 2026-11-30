@@ -24,6 +24,12 @@
     font-family: "Poppins", sans-serif;
 }
 
+html,
+body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
 body {
     background: var(--bg-primary);
     color: var(--text-primary);
